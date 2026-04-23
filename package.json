@@ -1,4 +1,11 @@
 {
+  "name": "httpcrud",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
   "dependencies": {
     "express": "^5.2.1"
   },
